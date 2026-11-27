@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greenleaf Coffee Company</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons (for the location pin, social icons, etc.) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- My CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar navbar-expand-lg bg-white sticky-top site-nav">
+    <div class="container-fluid px-lg-5">
+
+      <!-- Logo: replace this div with <img src="images/logo.png" class="logo-img"> if needed -->
+      <a class="navbar-brand me-4" href="index.html">
+        <div class="logo-circle">G</div>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link main-link" href="menu.html">MENU</a></li>
+          <li class="nav-item"><a class="nav-link main-link" href="#">REWARDS</a></li>
+          <li class="nav-item"><a class="nav-link main-link" href="#">GIFT CARDS</a></li>
+        </ul>
+
+        <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-3 py-3 py-lg-0">
+          <a href="#" class="find-store me-lg-3"><i class="bi bi-geo-alt-fill"></i> Find a store</a>
+          <div class="d-flex gap-2">
+            <a href="#" class="btn btn-pill btn-outline-black">Sign in</a>
+            <a href="#" class="btn btn-pill btn-black">Join now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <section class="container-xl px-lg-5 mt-4">
+    <div class="row g-0 feature-block bg-green-dark text-white">
+      <div class="col-md-6 feature-img-box img-hero">
+        <img class="feature-img" src="https://cloudassets.starbucks.com/is/image/sbuxcorp/002_BlackFridayeGiftOffer-HomepageWebsiteStripe-IMG" alt="Two digital eGifts that read “Starbucks” adorned in holiday garlands and sparkles.">
+      </div>
+      <!-- Text side -->
+      <div class="col-md-6 feature-text">
+        <h1 class="feature-title">Winter favorites are back</h1>
+        <p class="feature-body">Warm up with toasted spice, creamy foam and a hint of maple. Our seasonal drinks are here for a limited time.</p>
+        <a href="menu.html" class="btn btn-pill btn-outline-white">Order now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROMO SECTIONS ================= -->
+  <section class="container-xl px-lg-5">
+
+    <!-- Promo 1: text left, image right -->
+    <div class="row g-0 feature-block bg-cream">
+      <div class="col-md-6 feature-img-box img-promo1 order-md-2">
+        <img class="feature-img" src="https://cloudassets.starbucks.com/is/image/sbuxcorp/002_CranberryBlissBarTray-HomepageWebsiteStripe-US" alt="A Cranberry Bliss® Bar tray." loading="lazy">
+      </div>
+      <div class="col-md-6 feature-text order-md-1">
+        <h2 class="feature-title">Peppermint mocha season</h2>
+        <p class="feature-body">Rich chocolate meets cool peppermint. Enjoy it hot, iced or blended.</p>
+        <a href="menu.html" class="btn btn-pill btn-outline-black">Explore drinks</a>
+      </div>
+    </div>
+
+    <!-- Promo 2: image left, text right -->
+    <div class="row g-0 feature-block bg-green text-white">
+      <div class="col-md-6 feature-img-box img-promo2">
+        <img class="feature-img" src="https://cloudassets.starbucks.com/is/image/sbuxcorp/001_HolidayBlend-HomepageWebsiteStripe-IMG-8" alt="Illustration of an album cover that reads “Holiday Blend 2026” above the Starbucks Siren wearing headphones." loading="lazy">
+      </div>
+      <div class="col-md-6 feature-text">
+        <h2 class="feature-title">Gifts they'll love</h2>
+        <p class="feature-body">Send a digital gift card in seconds, or pick up a holiday mug in store.</p>
+        <a href="#" class="btn btn-pill btn-outline-white">Send a gift card</a>
+      </div>
+    </div>
+
+    <!-- Promo 3: text left, image right -->
+    <div class="row g-0 feature-block bg-mint">
+      <div class="col-md-6 feature-img-box img-promo3 order-md-2">
+        <img class="feature-img" src="https://cloudassets.starbucks.com/is/image/sbuxcorp/002_ThanksgivingeGift-HomepageWebsiteStripe-IMG" alt="A digital eGift decorated with carrots, potatoes, herbs and more that reads “Happy Thanksgiving.”" loading="lazy">
+      </div>
+      <div class="col-md-6 feature-text order-md-1">
+        <h2 class="feature-title">Double Star days</h2>
+        <p class="feature-body">Members earn twice the Stars on every order this weekend. Not a member yet? Joining is free.</p>
+        <a href="#" class="btn btn-pill btn-outline-black">Join now</a>
+      </div>
+    </div>
+
+    <!-- Promo 4: image left, text right -->
+    <div class="row g-0 feature-block bg-brown text-white">
+      <div class="col-md-6 feature-img-box img-promo4">
+        <img class="feature-img" src="https://cloudassets.starbucks.com/is/image/sbuxcorp/FY27-Starbucks-Shop-Web-Stripe-MOCK-102926" alt="A woman stands outside wearing a Bearista hoodie." loading="lazy">
+      </div>
+      <div class="col-md-6 feature-text">
+        <h2 class="feature-title">Order ahead, skip the line</h2>
+        <p class="feature-body">Use the app to order and pay before you arrive. Your drink will be ready when you are.</p>
+        <a href="#" class="btn btn-pill btn-outline-white">Get the app</a>
+      </div>
+    </div>
+
+    <!-- Small text under promos (like the real site) -->
+    <p class="small-print text-center my-5">*Offer valid for members only. See terms for details. At participating stores.</p>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container-fluid px-lg-5">
+      <div class="row">
+        <div class="col-md-6 col-lg-3 mb-4">
+          <h6 class="footer-heading">About Us</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#">Our Company</a></li>
+            <li><a href="#">Our Coffee</a></li>
+            <li><a href="#">Stories and News</a></li>
+            <li><a href="#">Customer Service</a></li>
+          </ul>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4">
+          <h6 class="footer-heading">Careers</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#">Culture and Values</a></li>
+            <li><a href="#">Inclusion and Diversity</a></li>
+            <li><a href="#">College Program</a></li>
+            <li><a href="#">Job Search</a></li>
+          </ul>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4">
+          <h6 class="footer-heading">Social Impact</h6>
